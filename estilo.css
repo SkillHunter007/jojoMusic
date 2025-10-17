@@ -1,0 +1,141 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  background-image: url(./Jojo/stands/wallpaper/fundo\ 1.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  display: flex;
+  align-content: center;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  flex-direction: column;
+  color: white;
+  font-family: "Georgia", serif;
+  transition: background-image 0.5s ease-in-out;
+}
+#imagem-container {
+  /* width: 400px;
+  height: 400px; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+#jojo {
+  max-width: 700%;
+  max-height: 700%;
+}
+
+#name {
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* centraliza verticalmente */
+  align-items: center; /* centraliza horizontalmente */
+  text-align: center; /* garante que o texto fique centralizado */
+  height: 100%; /* garante alinhamento mesmo se o bloco crescer */
+}
+
+#musica-name {
+  display: inline-block;
+  overflow: hidden;
+  white-space: nowrap;
+  animation: rolar 3s linear infinite;
+  word-wrap: break-word; /* quebra linhas longas automaticamente */
+}
+
+@keyframes rolar {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.container-botoes {
+  display: flex;
+  flex-direction: row-reverse;
+  gap: 15px;
+}
+.aplicativo {
+  display: flex;
+  flex-direction: column;
+  align-content: center;
+  justify-content: center;
+  align-items: center;
+  gap: 19px;
+}
+#musica-name {
+  font-size: 23px;
+  font-weight: 900;
+  text-align: center;
+}
+
+#banda-name {
+  font-size: 20px;
+}
+
+#stand-name {
+  font-size: 18px;
+}
+.jojo {
+  margin-left: 100px;
+}
+h1 {
+  background: linear-gradient(
+    180deg,
+    #f1c7a3 0%,
+    #f0b98a 100%
+  ); /* pele -> leve sombra */
+  color: #ff5da2; /* rosa primário */
+  padding: 18px 28px;
+  border-radius: 12px;
+  font-family: "Georgia", serif;
+  border: 3px solid rgba(197, 54, 115, 0.9); /* contorno rosa escuro */
+  text-shadow: 0 2px 0 rgba(255, 255, 255, 0.12),
+    0 6px 12px rgba(30, 30, 46, 0.18);
+  position: absolute;
+  top: 20px;
+  left: 20px;
+}
+#mini-texto {
+  color: #ff5da2;
+  font-family: "Georgia", serif;
+}
+
+#avançar,
+#voltar {
+  width: 100px;
+}
+
+#play-pause {
+  width: 100px;
+}
+.pause {
+  display: none;
+}
+.tocando .play {
+  display: none;
+}
+
+.tocando .pause {
+  display: block;
+}
+
+#voltar,
+#avançar,
+.play,
+.pause #voltar {
+  cursor: pointer;
+}
